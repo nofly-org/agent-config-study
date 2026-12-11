@@ -1,0 +1,81 @@
+{
+  "generated": "2026-12-11T20:17:06.747Z",
+  "filesWithTrustRemoteCode": 4029,
+  "repos": 3713,
+  "calls": 8657,
+  "byFunction": {
+    "from_pretrained": 8399,
+    "LLM": 182,
+    "pipeline": 52,
+    "SentenceTransformer": 22,
+    "CrossEncoder": 2
+  },
+  "idResolution": {
+    "dynamic": 5639,
+    "resolved": 1919,
+    "literal": 1089,
+    "none": 10
+  },
+  "hubCalls": 2148,
+  "hubCallRepos": 1027,
+  "revision": {
+    "none": 8431,
+    "variable": 183,
+    "ref": 36,
+    "sha": 7
+  },
+  "revisionPinnedShaPct": 0.1,
+  "codeRevision": {
+    "none": 8656,
+    "variable": 1
+  },
+  "uniqueModels": 542,
+  "modelsFound": 509,
+  "modelsWithCustomCode": 267,
+  "modelsNotFound": 33,
+  "modelsNotFoundByStatus": {
+    "401": 32,
+    "-1": 1
+  },
+  "modelsRenamed": 36,
+  "notFoundRepos": 37,
+  "namespaceMissing": {
+    "models": 11,
+    "namespaces": 11,
+    "repos": 11,
+    "renamedButOldNamespaceFree": 3
+  },
+  "namespaceStates": {
+    "not-checked": 202,
+    "org": 17,
+    "user": 14,
+    "missing": 11
+  },
+  "topNamespaces": {
+    "Qwen": 422,
+    "THUDM": 135,
+    "rhymes-ai": 132,
+    "microsoft": 129,
+    "meta-llama": 124,
+    "facebook": 93,
+    "deepseek-ai": 52,
+    "google": 42,
+    "ai4bharat": 40,
+    "GSAI-ML": 37,
+    "mistralai": 37,
+    "openvla": 33,
+    "openbmb": 30,
+    "OpenGVLab": 29,
+    "nvidia": 24,
+    "tiiuae": 23,
+    "openai-community": 22,
+    "internlm": 20,
+    "jinaai": 19,
+    "ashawkey": 19,
+    "llava-hf": 17,
+    "TinyLlama": 15,
+    "allenai": 15,
+    "vikhyatk": 14,
+    "lmsys": 14
+  }
+}

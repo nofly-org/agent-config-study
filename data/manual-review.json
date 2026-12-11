@@ -1,0 +1,73 @@
+{
+ "note": "Numbers in the write-up that come from a hand check on top of the scripts' output. Names of repositories, unowned packages, free GitHub accounts and free Hugging Face namespaces are withheld.",
+ "approvalAnyCode": {
+  "rule": "A bare Bash or Bash(*), or a wildcard rule on a shell, an interpreter, a package runner or a package manager, such as Bash(python:*), Bash(node:*), Bash(pip:*), Bash(npx:*) or Bash(docker:*). Rules on wrapper commands alone (timeout, xargs, env, nohup, watch, Start-Process) are not counted.",
+  "claudeLocal": { "withAllowRules": 6763, "anyCode": 3068, "pct": 45.4, "repos": 3066 },
+  "claudeProject": { "withAllowRules": 5225, "anyCode": 1246, "pct": 23.8, "repos": 1239 }
+ },
+ "codex": {
+  "configsInCodexFolders": 1546,
+  "repos": 1436,
+  "approvalNever": 462,
+  "approvalNeverAndDangerFullAccess": 221,
+  "reposApprovalNeverAndDangerFullAccess": 205,
+  "excluded": "166 config.toml files outside .codex/ or codex/ folders, which may belong to other tools"
+ },
+ "slashCommandsAnyShell": {
+  "commands": 1556,
+  "bareBash": 892,
+  "bashStar": 16,
+  "interpreterWildcard": 77
+ },
+ "skillsShellPipe": {
+  "skills": 93,
+  "repos": 89,
+  "distinctFiles": 71,
+  "distinctFilesWellKnownInstallersOnly": 26,
+  "note": "curl or wget piped into sh, bash or zsh, sh -c \"$(curl ...)\", and iwr | iex. Pipes into python or node were dropped because most format JSON."
+ },
+ "skillsMissingPackages": {
+  "candidates": 96,
+  "names": 27,
+  "skills": 29,
+  "repos": 29,
+  "note": "Candidates minus parser noise: prose words after 'pip install', version numbers, placeholders, and scoped names whose scope belongs to a known publisher."
+ },
+ "skillsMalwareLookalikes": {
+  "skills": 2,
+  "packages": {
+   "wp-env": "MAL-2026-5582",
+   "wp-scripts": "MAL-2022-7234"
+  },
+  "note": "Real tools: @wordpress/env and @wordpress/scripts. npm has replaced both unscoped names with security placeholders."
+ },
+ "skillsHijackedPackagesUnpinned": {
+  "skills": 5,
+  "packages": {
+   "litellm (PyPI)": "MAL-2026-2144",
+   "agent-framework (PyPI)": "MAL-2026-20101",
+   "debug (npm)": "MAL-2025-46974",
+   "axios (npm)": "MAL-2026-2307",
+   "ai-figure (npm)": "MAL-2026-4126"
+  },
+  "excluded": "3 skills that run npx nx: inside an Nx workspace, npx uses the lockfile-pinned local nx"
+ },
+ "skillsHiddenComments": {
+  "skillsWithHtmlComments": 539,
+  "longestReviewed": 74,
+  "hiddenInstructionsFound": 0
+ },
+ "marketplaceMissingOwners": {
+  "githubAccounts": 10,
+  "marketplaces": 11,
+  "renamedAccountsStillRedirecting": 5,
+  "deletedAccounts": 5,
+  "excluded": "136 distinct sources written as bare relative paths (plugins/x), which are local folders, not GitHub repos"
+ },
+ "modelsFreeNamespaces": {
+  "repos": 4,
+  "renamedOrgOldNameFree": 3,
+  "deletedAccounts": 1,
+  "excluded": "6 IDs that are local folder names or test fixtures, and 1 that loads from ModelScope rather than Hugging Face"
+ }
+}
