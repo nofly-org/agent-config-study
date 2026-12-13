@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this study or its data, please cite it as below."
+type: dataset
+title: "What 67,800 public coding-agent config files allow: approval lists, skills, slash commands, subagents, plugin marketplaces and trust_remote_code"
+abstract: >-
+  A study of 67,806 files from 56,335 public GitHub repositories: agent
+  settings files, skills, slash commands, subagents, plugin marketplaces and
+  Python files that load models with trust_remote_code. In 45.4% of the
+  committed Claude Code personal approval files that have allow rules, the
+  agent may run any code without asking. Aggregate data and scripts.
+authors:
+  - name: NoFly
+    website: "https://www.nofly.ai"
+date-released: 2026-12-11
+url: "https://github.com/nofly-org/agent-config-study"
+repository-code: "https://github.com/nofly-org/agent-config-study"
+# The data and text are CC BY 4.0. The scripts are Apache-2.0 (see LICENSE).
+license: CC-BY-4.0
+keywords:
+  - agent-skills
+  - ai-agents
+  - ai-security
+  - claude-code
+  - codex
+  - coding-agents
+  - gemini-cli
+  - github-copilot
+  - huggingface
+  - mcp
+  - security-research
+  - supply-chain-security
