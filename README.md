@@ -1,5 +1,7 @@
 # We read 67,800 files from 56,000 public repos to see what coding agents may do without asking. Nearly half of the personal approval lists allow any code.
 
+By the [NoFly](https://www.nofly.ai/?utm_source=github&utm_medium=readme&utm_campaign=agent-config-study&utm_content=byline) team, December 2026.
+
 Coding agents ask before they run a command, unless a file tells them not to. Approval lists, skills, slash commands, subagents and plugin marketplaces decide what an agent may do without asking and whose code it runs. Developers commit these files, copy them from project to project, and more and more often let the agent write them.
 
 This is our second look at agent configuration in public GitHub repositories. The [first study](https://github.com/nofly-org/mcp-config-study) covered MCP server configs and rules files. This one covers the rest: the permission settings of Claude Code, Codex, Gemini CLI, VS Code and Cursor, and the skills, slash commands, subagents and plugin marketplaces that agents load. We also looked at one related setting outside agent config: Python code that loads Hugging Face models with `trust_remote_code=True`.
@@ -15,6 +17,8 @@ This is our second look at agent configuration in public GitHub repositories. Th
 - **34.2% of subagents (1,642 of 4,798) declare no `tools`**, so they get every tool the main session has, MCP tools included.
 - **Plugin marketplaces:** 43.6% of the 6,426 plugins that marketplaces fetch from other repositories are not pinned to a commit. 11 marketplaces install plugins from 10 GitHub accounts that were deleted or renamed, and anyone can register those names.
 - **Models:** 8,657 `trust_remote_code=True` calls in 3,713 repos, and 7 of them pin a commit. 4 repos load a model from a Hugging Face name that is free to register.
+
+**Check your own repo.** `npx @nofly/agent check` flags approval rules that let an agent run any code without asking, and `npx @nofly/agent secrets --history` finds keys in the repo and its git history, approval lists included. Both run on your machine, with no account.
 
 ## What we collected
 
